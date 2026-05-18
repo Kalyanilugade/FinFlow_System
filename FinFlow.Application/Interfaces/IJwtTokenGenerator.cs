@@ -2,6 +2,6 @@
 {
     public interface IJwtTokenGenerator
     {
-        string GenerateToken(string email);
+        string GenerateToken(Guid userId, string email);
     }
 }
