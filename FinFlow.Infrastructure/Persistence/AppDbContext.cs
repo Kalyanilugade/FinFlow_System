@@ -12,5 +12,6 @@ namespace FinFlow.Infrastructure.Persistence
         }
 
         public DbSet<User> Users => Set<User>();
+        public DbSet<Income> Incomes { get; set; }
     }
 }

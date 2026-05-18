@@ -71,7 +71,7 @@ namespace FinFlow.Application.Services
             }
 
             return _jwtTokenGenerator
-                .GenerateToken(user.Email);
-        }
+            .GenerateToken(user.Id, user.Email);
+            }
     }
 }
