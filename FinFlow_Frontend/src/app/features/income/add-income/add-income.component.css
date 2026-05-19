@@ -1,0 +1,154 @@
+.add-income-container{
+
+  min-height: 100vh;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  background: #f1f5f9;
+}
+
+.add-income-card{
+
+  width: 360px;
+
+  background: #0f274d;
+
+  padding: 30px;
+
+  border-radius: 16px;
+
+  box-shadow:
+    0 8px 25px rgba(0,0,0,0.15);
+}
+
+.add-income-title{
+
+  text-align: center;
+
+  color: white;
+
+  font-size: 28px;
+
+  font-weight: 700;
+
+  margin-bottom: 25px;
+}
+
+.form-group{
+
+  margin-bottom: 18px;
+}
+
+.form-control{
+
+  width: 100%;
+
+  height: 42px;
+
+  border: none;
+
+  border-radius: 8px;
+
+  padding: 0 14px;
+
+  font-size: 14px;
+
+  background: white;
+}
+
+.form-control:focus{
+
+  outline: none;
+}
+
+.btn-add-income{
+
+  width: 100%;
+
+  height: 44px;
+
+  border: none;
+
+  border-radius: 8px;
+
+  background: #2563eb;
+
+  color: white;
+
+  font-size: 15px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.btn-add-income:hover{
+
+  background: #1d4ed8;
+}
+
+.view-btn{
+
+  display: block;
+
+  text-align: center;
+
+  margin-top: 16px;
+
+  background: #111827;
+
+  color: white;
+
+  text-decoration: none;
+
+  padding: 12px;
+
+  border-radius: 8px;
+
+  font-size: 14px;
+
+  font-weight: 600;
+}
+
+.view-btn:hover{
+
+  background: #1f2937;
+}
+
+.success-msg{
+
+  background: #166534;
+
+  color: white;
+
+  padding: 10px;
+
+  border-radius: 8px;
+
+  margin-bottom: 16px;
+
+  text-align: center;
+
+  font-size: 14px;
+}
+
+.error-msg{
+
+  background: #991b1b;
+
+  color: white;
+
+  padding: 10px;
+
+  border-radius: 8px;
+
+  margin-bottom: 16px;
+
+  text-align: center;
+
+  font-size: 14px;
+}
