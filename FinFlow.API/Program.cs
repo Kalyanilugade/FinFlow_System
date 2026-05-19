@@ -1,5 +1,6 @@
 using FinFlow.Application.Interfaces;
 using FinFlow.Application.Services;
+using FinFlow.Domain.Interfaces;
 using FinFlow.Infrastructure.Authentication;
 using FinFlow.Infrastructure.Persistence;
 using FinFlow.Infrastructure.Repositories;
@@ -99,6 +100,9 @@ builder.Services.AddScoped<IIncomeRepository, IncomeRepository>();
 builder.Services.AddScoped<IIncomeService, IncomeService>();
 
 
+builder.Services.AddScoped<IExpenseRepository,ExpenseRepository>();
+
+builder.Services.AddScoped<IExpenseService,ExpenseService>();
 // =============================
 // JWT Authentication
 // =============================
