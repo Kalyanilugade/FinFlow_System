@@ -1,0 +1,75 @@
+<div class="login-container">
+
+  <div class="login-card">
+
+    <h1 class="login-title">
+      FinFlow
+    </h1>
+
+    <p class="login-subtitle">
+      Login to continue
+    </p>
+
+    <div *ngIf="message"
+         class="success-msg">
+
+      {{message}}
+
+    </div>
+
+    <div *ngIf="error"
+         class="error-msg">
+
+      {{error}}
+
+    </div>
+
+    <form
+      [formGroup]="form"
+      (ngSubmit)="login()">
+
+      <div class="form-group">
+
+        <input
+          type="email"
+          class="form-control"
+          formControlName="email"
+          placeholder="Email">
+
+      </div>
+
+      <div class="form-group">
+
+        <input
+          type="password"
+          class="form-control"
+          formControlName="password"
+          placeholder="Password">
+
+      </div>
+
+      <button class="btn-login">
+
+        Login
+
+      </button>
+
+    </form>
+
+    <div class="bottom-text">
+
+      Don’t have account?
+
+      <a
+        routerLink="/register"
+        class="auth-link">
+
+        Register
+
+      </a>
+
+    </div>
+
+  </div>
+
+</div>

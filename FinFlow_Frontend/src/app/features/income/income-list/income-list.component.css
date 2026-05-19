@@ -1,0 +1,124 @@
+.list-container{
+
+  min-height: 100vh;
+
+  background: #f1f5f9;
+
+  padding: 40px;
+}
+
+.list-card{
+
+  background: #0f274d;
+
+  border-radius: 16px;
+
+  padding: 30px;
+
+  box-shadow:
+    0 8px 25px rgba(0,0,0,0.15);
+}
+
+.list-header{
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin-bottom: 25px;
+}
+
+.list-title{
+
+  color: white;
+
+  font-size: 28px;
+
+  font-weight: 700;
+}
+
+.add-btn{
+
+  background: #2563eb;
+
+  color: white;
+
+  text-decoration: none;
+
+  padding: 10px 18px;
+
+  border-radius: 8px;
+
+  font-size: 14px;
+
+  font-weight: 600;
+}
+
+.add-btn:hover{
+
+  background: #1d4ed8;
+}
+
+.table{
+
+  width: 100%;
+
+  border-collapse: collapse;
+
+  overflow: hidden;
+
+  border-radius: 10px;
+}
+
+.table thead{
+
+  background: #1e3a5f;
+}
+
+.table th{
+
+  color: white;
+
+  padding: 14px;
+
+  text-align: left;
+
+  font-size: 14px;
+}
+
+.table td{
+
+  background: white;
+
+  padding: 14px;
+
+  font-size: 14px;
+
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.delete-btn{
+
+  background: #dc2626;
+
+  color: white;
+
+  border: none;
+
+  padding: 8px 14px;
+
+  border-radius: 6px;
+
+  cursor: pointer;
+
+  font-size: 13px;
+
+  font-weight: 600;
+}
+
+.delete-btn:hover{
+
+  background: #b91c1c;
+}

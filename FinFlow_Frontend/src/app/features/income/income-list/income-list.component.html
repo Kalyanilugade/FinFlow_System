@@ -1,0 +1,75 @@
+<div class="list-container">
+
+  <div class="list-card">
+
+    <div class="list-header">
+
+      <h2 class="list-title">
+        Income List
+      </h2>
+
+      <a
+        routerLink="/add-income"
+        class="add-btn">
+
+        Add Income
+
+      </a>
+
+    </div>
+
+    <table class="table">
+
+      <thead>
+
+        <tr>
+
+          <th>Source</th>
+
+          <th>Amount</th>
+
+          <th>Date</th>
+
+          <th>Action</th>
+
+        </tr>
+
+      </thead>
+
+      <tbody>
+
+        <tr *ngFor="let income of incomes">
+
+          <td>
+            {{income.source}}
+          </td>
+
+          <td>
+            ₹ {{income.amount}}
+          </td>
+
+          <td>
+            {{income.createdAt | date}}
+          </td>
+
+          <td>
+
+            <button
+              class="delete-btn"
+              (click)="deleteIncome(income.id)">
+
+              Delete
+
+            </button>
+
+          </td>
+
+        </tr>
+
+      </tbody>
+
+    </table>
+
+  </div>
+
+</div>
