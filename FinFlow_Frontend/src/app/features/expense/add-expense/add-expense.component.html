@@ -1,0 +1,68 @@
+<div class="expense-container">
+
+  <div class="expense-card">
+
+    <h2 class="expense-title">
+
+      Add Expense
+
+    </h2>
+
+    <div
+      *ngIf="successMessage"
+      class="success-msg">
+
+      {{successMessage}}
+
+    </div>
+
+    <div
+      *ngIf="errorMessage"
+      class="error-msg">
+
+      {{errorMessage}}
+
+    </div>
+
+ <form
+  [formGroup]="form"
+  (ngSubmit)="addExpense()">
+
+  <input
+    type="text"
+    class="form-control"
+    placeholder="Expense Title"
+    formControlName="title">
+
+  <input
+    type="number"
+    class="form-control"
+    placeholder="Amount"
+    formControlName="amount">
+
+  <input
+    type="text"
+    class="form-control"
+    placeholder="Category"
+    formControlName="category">
+
+  <button
+    class="btn-expense">
+
+    Add Expense
+
+  </button>
+  
+</form>
+
+    <a
+      routerLink="/expense-list"
+      class="view-btn">
+
+      View Expense List
+
+    </a>
+
+  </div>
+
+</div>

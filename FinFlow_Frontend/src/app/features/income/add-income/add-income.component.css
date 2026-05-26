@@ -152,3 +152,30 @@
 
   font-size: 14px;
 }
+.dashboard-btn{
+
+  display: block;
+
+  width: 100%;
+
+  margin-top: 12px;
+
+  text-align: center;
+
+  background: #2563eb;
+
+  color: white;
+
+  text-decoration: none;
+
+  padding: 12px;
+
+  border-radius: 8px;
+
+  font-weight: 600;
+}
+
+.dashboard-btn:hover{
+
+  background: #1d4ed8;
+}

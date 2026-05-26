@@ -103,6 +103,10 @@ builder.Services.AddScoped<IIncomeService, IncomeService>();
 builder.Services.AddScoped<IExpenseRepository,ExpenseRepository>();
 
 builder.Services.AddScoped<IExpenseService,ExpenseService>();
+
+builder.Services.AddScoped<
+    IDashboardService,
+    DashboardService>();
 // =============================
 // JWT Authentication
 // =============================

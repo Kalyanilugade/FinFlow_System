@@ -12,41 +12,80 @@ from './features/income/add-income/add-income.component';
 import { IncomeListComponent }
 from './features/income/income-list/income-list.component';
 
+import { AddExpenseComponent }
+from './features/expense/add-expense/add-expense.component';
+
+import { ExpenseListComponent }
+from './features/expense/expense-list/expense-list.component';
+
+import { DashboardComponent }
+from './features/dashboard/dashboard.component';
+
 import { authGuard }
 from './core/guards/auth.guard';
 
 export const routes: Routes = [
 
-  // FIRST PAGE
+  // DEFAULT ROUTE
+
   {
     path: '',
     redirectTo: 'register',
     pathMatch: 'full'
   },
 
-  // REGISTER
+  // AUTH
+
   {
     path: 'register',
     component: RegisterComponent
   },
 
-  // LOGIN
   {
     path: 'login',
     component: LoginComponent
   },
 
-  // ADD INCOME
+  // DASHBOARD
+
+  {
+    path: 'dashboard',
+    component: DashboardComponent,
+    canActivate: [authGuard]
+  },
+
+  // INCOME
+
   {
     path: 'add-income',
     component: AddIncomeComponent,
     canActivate: [authGuard]
   },
 
-  // INCOME LIST
   {
     path: 'income-list',
     component: IncomeListComponent,
     canActivate: [authGuard]
+  },
+
+  // EXPENSE
+
+  {
+    path: 'add-expense',
+    component: AddExpenseComponent,
+    canActivate: [authGuard]
+  },
+
+  {
+    path: 'expense-list',
+    component: ExpenseListComponent,
+    canActivate: [authGuard]
+  },
+
+  // INVALID ROUTE
+
+  {
+    path: '**',
+    redirectTo: 'login'
   }
 ];

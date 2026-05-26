@@ -56,7 +56,7 @@ error = '';
 
         setTimeout(() => {
 
-          this.router.navigate(['/add-income']);
+          this.router.navigate(['/dashboard']);
 
         }, 1000);
       },

@@ -122,3 +122,17 @@
 
   background: #b91c1c;
 }
+.dashboard-btn{
+
+  background: #2563eb;
+
+  color: white;
+
+  text-decoration: none;
+
+  padding: 10px 16px;
+
+  border-radius: 8px;
+
+  margin-right: 1000px;
+}
