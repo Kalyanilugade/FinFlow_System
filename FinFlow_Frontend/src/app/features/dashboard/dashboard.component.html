@@ -1,0 +1,172 @@
+<div class="dashboard-container">
+
+  <!-- TOP SECTION -->
+
+  <div class="top-section">
+
+    <h1 class="dashboard-title">
+
+      Financial Dashboard
+
+    </h1>
+
+    <div class="button-group">
+
+      <a
+        routerLink="/add-income"
+        class="nav-btn income-btn">
+
+        Add Income
+
+      </a>
+
+      <a
+  routerLink="/add-expense"
+  class="nav-btn expense-btn">
+
+  Add Expense
+
+</a>
+
+    </div>
+
+  </div>
+
+  <!-- SUMMARY CARDS -->
+
+  <div class="card-grid">
+
+    <div class="dashboard-card income-card">
+
+      <h3>Total Income</h3>
+
+      <p>
+        ₹ {{dashboardData?.totalIncome}}
+      </p>
+
+    </div>
+
+    <div class="dashboard-card expense-card">
+
+      <h3>Total Expense</h3>
+
+      <p>
+        ₹ {{dashboardData?.totalExpense}}
+      </p>
+
+    </div>
+
+    <div class="dashboard-card balance-card">
+
+      <h3>Balance</h3>
+
+      <p>
+        ₹ {{dashboardData?.balance}}
+      </p>
+
+    </div>
+
+  </div>
+
+  <!-- PIE CHART -->
+
+  <div class="chart-card">
+
+    <h2 class="section-title">
+
+      Income vs Expense
+
+    </h2>
+
+    <div class="chart-wrapper">
+
+      <canvas
+        baseChart
+        [data]="pieChartData"
+        [type]="pieChartType"
+        [options]="pieChartOptions">
+
+      </canvas>
+
+    </div>
+
+  </div>
+
+  <!-- BAR CHART -->
+
+  <div class="chart-card">
+
+    <h2 class="section-title">
+
+      Financial Overview
+
+    </h2>
+
+    <div class="bar-chart-wrapper">
+
+      <canvas
+        baseChart
+        [data]="barChartData"
+        [type]="barChartType"
+        [options]="barChartOptions">
+
+      </canvas>
+
+    </div>
+
+  </div>
+
+  <!-- RECENT TRANSACTIONS -->
+
+  <div class="table-card">
+
+    <h2 class="section-title">
+
+      Recent Transactions
+
+    </h2>
+
+    <table class="transaction-table">
+
+      <thead>
+
+        <tr>
+
+          <th>Type</th>
+
+          <th>Name</th>
+
+          <th>Amount</th>
+
+        </tr>
+
+      </thead>
+
+      <tbody>
+
+        <tr
+          *ngFor="
+            let item of
+            dashboardData?.recentTransactions">
+
+          <td>
+            {{item.type}}
+          </td>
+
+          <td>
+            {{item.name}}
+          </td>
+
+          <td>
+            ₹ {{item.amount}}
+          </td>
+
+        </tr>
+
+      </tbody>
+
+    </table>
+
+  </div>
+
+</div>X

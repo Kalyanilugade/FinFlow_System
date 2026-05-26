@@ -1,0 +1,86 @@
+<div class="expense-list-container">
+
+  <div class="expense-list-card">
+
+    <div class="top-bar">
+
+      <h2>
+
+        Expense List
+
+      </h2>
+
+      <a
+        routerLink="/add-expense"
+        class="add-btn">
+
+        Add Expense
+
+      </a>
+        <a
+      routerLink="/dashboard"
+      class="dashboard-btn">
+
+      Dashboard
+
+    </a>
+    </div>
+     
+
+    <table>
+
+      <thead>
+
+        <tr>
+
+          <th>Title</th>
+
+          <th>Amount</th>
+
+          <th>Date</th>
+
+          <th>Action</th>
+
+        </tr>
+
+      </thead>
+
+      <tbody>
+
+        <tr
+          *ngFor="
+            let item of expenses">
+
+          <td>
+            {{item.title}}
+          </td>
+
+          <td>
+            ₹ {{item.amount}}
+          </td>
+
+          <td>
+            {{item.date | date}}
+          </td>
+
+          <td>
+
+            <button
+              class="delete-btn"
+              (click)="deleteExpense(item.id)">
+
+              Delete
+
+            </button>
+
+          </td>
+
+        </tr>
+
+      </tbody>
+
+    </table>
+
+  </div>
+
+</div>

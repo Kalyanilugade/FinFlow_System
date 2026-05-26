@@ -1,0 +1,101 @@
+.expense-list-container{
+
+  padding: 40px;
+}
+
+.expense-list-card{
+
+  background: white;
+
+  border-radius: 16px;
+
+  padding: 25px;
+
+  box-shadow:
+    0 8px 20px rgba(0,0,0,0.08);
+}
+
+.top-bar{
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin-bottom: 20px;
+}
+
+.top-bar h2{
+
+  color: #0f172a;
+}
+
+.add-btn{
+
+  background: #dc2626;
+
+  color: white;
+
+  text-decoration: none;
+
+  padding: 10px 16px;
+
+  border-radius: 8px;
+  margin-left: 950px;
+}
+
+table{
+
+  width: 100%;
+
+  border-collapse: collapse;
+}
+
+thead{
+
+  background: #0f274d;
+
+  color: white;
+}
+
+th,
+td{
+
+  padding: 14px;
+
+  text-align: left;
+
+  border-bottom:
+    1px solid #e2e8f0;
+}
+
+.delete-btn{
+
+  background: #dc2626;
+
+  color: white;
+
+  border: none;
+
+  padding: 8px 14px;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+}
+.dashboard-btn{
+
+  background: #2563eb;
+
+  color: white;
+
+  text-decoration: none;
+
+  padding: 10px 16px;
+
+  border-radius: 8px;
+
+  font-weight: 600;
+  
+}
